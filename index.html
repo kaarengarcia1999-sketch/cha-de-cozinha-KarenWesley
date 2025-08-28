@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chá de Cozinha — Karen & Wesley</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Lista de presentes do Chá de Cozinha — Karen & Wesley" />
+</head>
+<body>
+  <header class="top">
+    <div class="container">
+      <h1>Chá de Cozinha</h1>
+      <p class="couple">Karen &amp; Wesley</p>
+      <p class="date">Será uma alegria enorme compartilhar esse momento com você! 🥂</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Lista de Presentes</h2>
+      <p>Toque no item para marcar como reservado. Use o botão para compartilhar.</p>
+      <div class="controls">
+        <input id="newItemInput" placeholder="Adicionar presente (ex: Jogo de panelas)" />
+        <button id="addBtn">Adicionar</button>
+        <button id="resetBtn" title="Limpar reservas">Limpar reservas</button>
+      </div>
+    </section>
+
+    <section id="giftList" aria-live="polite">
+      <!-- itens aparecem via JS -->
+    </section>
+
+    <div class="actions">
+      <button id="shareBtn">Compartilhar lista</button>
+      <button id="copyBtn">Copiar link</button>
+    </div>
+
+    <footer class="footer">
+      <small>Desenvolvido com ❤️ — Customize à vontade</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
